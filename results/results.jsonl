@@ -1,0 +1,205 @@
+{"config": "single", "test": "load", "ok": true, "n_cpu_moe": 24, "vram_mb": [11747, 1], "t": 30, "ts": 1798204395.0}
+{"config": "single", "test": "gen", "mtp": false, "tps": 37.5, "t": 59, "ts": 1798204424.4}
+{"config": "single", "test": "prefill", "tps": 705.0, "prompt_n": 7857, "t": 71, "ts": 1798204435.6}
+{"config": "single", "test": "gen_deep", "tps": 35.9, "context_tokens": 24065, "t": 110, "ts": 1798204474.9}
+{"config": "single", "test": "team", "mtp": false, "agents": 1, "each_tps": 37.4, "total_tps": 35.0, "t": 125, "ts": 1798204489.6}
+{"config": "single", "test": "team", "mtp": false, "agents": 2, "each_tps": 30.0, "total_tps": 57.4, "t": 142, "ts": 1798204507.4}
+{"config": "single", "test": "team", "mtp": false, "agents": 3, "each_tps": 24.8, "total_tps": 71.3, "t": 164, "ts": 1798204528.9}
+{"config": "single", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "```\n[3, 2, 1]\n```", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "`def`", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 167, "ts": 1798204532.0}
+{"config": "single", "test": "gen", "mtp": true, "error": "did not fit (out of memory)", "t": 180, "ts": 1798204545.1}
+{"config": "single", "test": "context", "kv": "f16", "max_ctx": 98304, "vram_mb": [11637, 1], "t": 194, "ts": 1798204558.8}
+{"config": "single", "test": "context", "kv": "q8_0", "max_ctx": 98304, "vram_mb": [10543, 1], "t": 214, "ts": 1798204578.6}
+{"config": "layer", "test": "load", "ok": true, "n_cpu_moe": 0, "vram_mb": [11213, 10647], "t": 229, "ts": 1798204593.5}
+{"config": "layer", "test": "gen", "mtp": false, "tps": 75.1, "t": 243, "ts": 1798204608.1}
+{"config": "layer", "test": "prefill", "tps": 2413.1, "prompt_n": 7857, "t": 246, "ts": 1798204611.3}
+{"config": "layer", "test": "gen_deep", "tps": 68.2, "context_tokens": 24065, "t": 260, "ts": 1798204625.2}
+{"config": "layer", "test": "team", "mtp": false, "agents": 1, "each_tps": 74.6, "total_tps": 67.6, "t": 268, "ts": 1798204632.8}
+{"config": "layer", "test": "team", "mtp": false, "agents": 2, "each_tps": 63.4, "total_tps": 121.5, "t": 276, "ts": 1798204641.2}
+{"config": "layer", "test": "team", "mtp": false, "agents": 3, "each_tps": 50.3, "total_tps": 143.6, "t": 287, "ts": 1798204651.9}
+{"config": "layer", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "```\n[3, 2, 1]\n```", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "`def`", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tegna", "pass": false}], "t": 289, "ts": 1798204653.6}
+{"config": "layer", "test": "gen", "mtp": true, "tps": 110.0, "t": 315, "ts": 1798204679.6}
+{"config": "layer", "test": "team", "mtp": true, "agents": 1, "each_tps": 113.1, "total_tps": 107.6, "t": 319, "ts": 1798204684.4}
+{"config": "layer", "test": "team", "mtp": true, "agents": 3, "each_tps": 76.4, "total_tps": 207.7, "t": 327, "ts": 1798204691.8}
+{"config": "layer", "test": "sanity", "mtp": true, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "```\n[3, 2, 1]\n```", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "`def`", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tegna", "pass": false}], "identical_to_no_mtp": true, "t": 328, "ts": 1798204693.4}
+{"config": "layer", "test": "context", "kv": "f16", "max_ctx": 98304, "vram_mb": [11147, 10591], "t": 357, "ts": 1798204721.8}
+{"config": "layer", "test": "context", "kv": "q8_0", "max_ctx": 196608, "vram_mb": [11599, 11043], "t": 371, "ts": 1798204736.4}
+{"config": "row", "test": "load", "ok": false, "reason": "server exited", "t": 379, "ts": 1798204744.0}
+{"config": "tensor", "test": "load", "ok": true, "n_cpu_moe": 0, "vram_mb": [11569, 11569], "t": 389, "ts": 1798204753.5}
+{"config": "tensor", "test": "gen", "mtp": false, "tps": 81.4, "t": 403, "ts": 1798204767.5}
+{"config": "tensor", "test": "prefill", "tps": 1705.6, "prompt_n": 7857, "t": 407, "ts": 1798204772.1}
+{"config": "tensor", "test": "team", "mtp": false, "agents": 1, "each_tps": 83.7, "total_tps": 76.5, "t": 414, "ts": 1798204778.8}
+{"config": "tensor", "test": "team", "mtp": false, "agents": 2, "each_tps": 68.5, "total_tps": 128.8, "t": 422, "ts": 1798204786.8}
+{"config": "tensor", "test": "team", "mtp": false, "agents": 3, "each_tps": 57.7, "total_tps": 161.3, "t": 431, "ts": 1798204796.3}
+{"config": "tensor", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "[3, 2, 1]", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "`def`", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 434, "ts": 1798204798.7}
+{"config": "graph", "test": "load", "ok": false, "reason": "server exited", "t": 442, "ts": 1798204807.0}
+{"config": "two_engines", "test": "load", "ok": true, "n_cpu_moe": 24, "vram_mb": [10877, 10877], "t": 450, "ts": 1798204815.1}
+{"config": "two_engines", "test": "gen", "mtp": false, "tps": 49.1, "t": 473, "ts": 1798204837.9}
+{"config": "two_engines", "test": "team", "mtp": false, "agents": 1, "each_tps": 49.6, "total_tps": 47.3, "t": 484, "ts": 1798204848.7}
+{"config": "two_engines", "test": "team", "mtp": false, "agents": 2, "each_tps": 17.2, "total_tps": 29.0, "t": 519, "ts": 1798204884.1}
+{"config": "two_engines", "test": "team", "mtp": false, "agents": 3, "each_tps": 12.2, "total_tps": 34.7, "t": 563, "ts": 1798204928.3}
+{"config": "two_engines", "test": "team", "mtp": false, "agents": 4, "each_tps": 11.1, "total_tps": 41.8, "t": 612, "ts": 1798204977.3}
+{"config": "two_engines", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "```\n[3, 2, 1]\n```", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "`def`", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 615, "ts": 1798204979.5}
+{"config": "basalt_single", "test": "load", "ok": false, "reason": "Basalt needs a Blackwell GPU (RTX 50 series); this card is not supported", "t": 627, "ts": 1798204992.3}
+{"config": "basalt_dual", "test": "load", "ok": false, "reason": "Basalt needs a Blackwell GPU (RTX 50 series); this card is not supported", "t": 627, "ts": 1798204992.4}
+{"config": "strata_single", "test": "load", "ok": false, "reason": "Q-RCO-CHiPS-IQ2_S, GSQ-RCO-CHiPS-IQ3_XXS, GSQ-RCO-CHiPS-IQ3_S, CHiPS-NVFP4, CHiPS-UD-Q4_K_XL, CHiPS-UD-IQ4_XS, CHiPS-UD-Q5_K_XL, CHiPS-UD-Q6_K_XL, CHiPS-Q8_0, CHiPS-BF16, GSQ-RCO-IQ1_S, GSQ-RCO-IQ1_M.", "t": 633, "ts": 1798204997.7}
+{"config": "strata_dual", "test": "load", "ok": false, "reason": "Q-RCO-CHiPS-IQ2_S, GSQ-RCO-CHiPS-IQ3_XXS, GSQ-RCO-CHiPS-IQ3_S, CHiPS-NVFP4, CHiPS-UD-Q4_K_XL, CHiPS-UD-IQ4_XS, CHiPS-UD-Q5_K_XL, CHiPS-UD-Q6_K_XL, CHiPS-Q8_0, CHiPS-BF16, GSQ-RCO-IQ1_S, GSQ-RCO-IQ1_M.", "t": 638, "ts": 1798205002.9}
+{"config": "ik_single", "test": "load", "ok": true, "n_cpu_moe": 32, "vram_mb": [8613, 1], "t": 67, "ts": 1798205069.5}
+{"config": "ik_single", "test": "gen", "mtp": false, "tps": 51.7, "t": 87, "ts": 1798205090.2}
+{"config": "ik_single", "test": "prefill", "tps": 536.3, "prompt_n": 7842, "t": 102, "ts": 1798205104.9}
+{"config": "ik_single", "test": "gen_deep", "tps": 38.0, "context_tokens": 24050, "t": 154, "ts": 1798205156.6}
+{"config": "ik_single", "test": "team", "mtp": false, "agents": 1, "each_tps": 37.9, "total_tps": 36.8, "t": 168, "ts": 1798205170.5}
+{"config": "ik_single", "test": "team", "mtp": false, "agents": 2, "each_tps": 32.4, "total_tps": 58.4, "t": 185, "ts": 1798205188.1}
+{"config": "ik_single", "test": "team", "mtp": false, "agents": 3, "each_tps": 26.1, "total_tps": 73.5, "t": 206, "ts": 1798205209.0}
+{"config": "ik_single", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "17 \u00d7 23 = 391.391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "The user asks: print(sorted([3, 1, 2])[::-1]) \u2014 sorted gives [1,2,3], reversed s", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "The user wants only the Python keyword used to define a function. That's \"def\".d", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "The user asks: \"What is the capital of Japan? One word.\" Answer: Tokyo.Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "The user wants me to reverse the string 'agent' and reply with the result only.\n", "pass": true}], "t": 211, "ts": 1798205213.6}
+{"config": "ik_single", "test": "gen", "mtp": true, "error": "server exited", "t": 222, "ts": 1798205225.4}
+{"config": "ik_single", "test": "context", "kv": "f16", "max_ctx": 196608, "vram_mb": [10609, 1], "t": 231, "ts": 1798205233.9}
+{"config": "ik_single", "test": "context", "kv": "q8_0", "max_ctx": 196608, "vram_mb": [8809, 1], "t": 248, "ts": 1798205251.1}
+{"config": "ik_layer", "test": "load", "ok": true, "n_cpu_moe": 0, "vram_mb": [11529, 11065], "t": 264, "ts": 1798205267.4}
+{"config": "ik_layer", "test": "gen", "mtp": false, "tps": 77.2, "t": 278, "ts": 1798205281.2}
+{"config": "ik_layer", "test": "prefill", "tps": 1560.1, "prompt_n": 7842, "t": 283, "ts": 1798205286.3}
+{"config": "ik_layer", "test": "gen_deep", "tps": 47.3, "context_tokens": 24050, "t": 306, "ts": 1798205308.8}
+{"config": "ik_layer", "test": "team", "mtp": false, "agents": 1, "each_tps": 48.0, "total_tps": 46.6, "t": 317, "ts": 1798205319.8}
+{"config": "ik_layer", "test": "team", "mtp": false, "agents": 2, "each_tps": 43.4, "total_tps": 76.4, "t": 330, "ts": 1798205333.2}
+{"config": "ik_layer", "test": "team", "mtp": false, "agents": 3, "each_tps": 32.6, "total_tps": 91.7, "t": 347, "ts": 1798205350.0}
+{"config": "ik_layer", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "17 \u00d7 23 = 391.391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "The list [3,1,2] sorted is [1,2,3], reversed slice [::-1] gives [3,2,1].[3, 2, 1", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "The user wants only the Python keyword used to define a function. That's \"def\".d", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "The user asks: \"What is the capital of Japan? One word.\" Answer: Tokyo.Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "The user wants me to reverse the string 'agent' and reply with the result only.\n", "pass": true}], "t": 350, "ts": 1798205353.2}
+{"config": "ik_layer", "test": "gen", "mtp": true, "error": "server exited", "t": 360, "ts": 1798205363.1}
+{"config": "ik_layer", "test": "context", "kv": "f16", "max_ctx": 98304, "vram_mb": [11319, 10957], "t": 383, "ts": 1798205386.4}
+{"config": "ik_layer", "test": "context", "kv": "q8_0", "max_ctx": 196608, "vram_mb": [11721, 11167], "t": 398, "ts": 1798205401.4}
+{"config": "ik_row", "test": "load", "ok": false, "reason": "server exited", "t": 408, "ts": 1798205410.9}
+{"config": "ik_graph", "test": "load", "ok": true, "n_cpu_moe": 0, "vram_mb": [11529, 11065], "t": 415, "ts": 1798205418.1}
+{"config": "ik_graph", "test": "gen", "mtp": false, "tps": 77.0, "t": 429, "ts": 1798205432.0}
+{"config": "ik_graph", "test": "prefill", "tps": 1570.7, "prompt_n": 7842, "t": 434, "ts": 1798205437.1}
+{"config": "ik_graph", "test": "team", "mtp": false, "agents": 1, "each_tps": 63.8, "total_tps": 61.6, "t": 442, "ts": 1798205445.4}
+{"config": "ik_graph", "test": "team", "mtp": false, "agents": 2, "each_tps": 43.4, "total_tps": 81.7, "t": 455, "ts": 1798205458.0}
+{"config": "ik_graph", "test": "team", "mtp": false, "agents": 3, "each_tps": 32.6, "total_tps": 91.6, "t": 472, "ts": 1798205474.7}
+{"config": "ik_graph", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "17 \u00d7 23 = 391.391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "The user asks: print(sorted([3, 1, 2])[::-1]) \u2014 sorted gives [1,2,3], reversed s", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "The user wants only the Python keyword used to define a function. That's \"def\".d", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "The user asks: \"What is the capital of Japan? One word.\" Answer: Tokyo.Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "The user wants me to reverse the string 'agent' and reply with the result only.\n", "pass": true}], "t": 475, "ts": 1798205478.0}
+{"config": "ik_two_engines", "test": "load", "ok": true, "n_cpu_moe": 32, "vram_mb": [7715, 7715], "t": 503, "ts": 1798205505.7}
+{"config": "ik_two_engines", "test": "gen", "mtp": false, "tps": 52.5, "t": 523, "ts": 1798205526.1}
+{"config": "ik_two_engines", "test": "team", "mtp": false, "agents": 1, "each_tps": 51.9, "total_tps": 50.1, "t": 533, "ts": 1798205536.4}
+{"config": "ik_two_engines", "test": "team", "mtp": false, "agents": 2, "each_tps": 21.8, "total_tps": 42.0, "t": 558, "ts": 1798205560.8}
+{"config": "ik_two_engines", "test": "team", "mtp": false, "agents": 3, "each_tps": 19.7, "total_tps": 52.0, "t": 587, "ts": 1798205590.3}
+{"config": "ik_two_engines", "test": "team", "mtp": false, "agents": 4, "each_tps": 14.4, "total_tps": 55.6, "t": 624, "ts": 1798205627.1}
+{"config": "ik_two_engines", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "17 \u00d7 23 = 391.391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "The list [3,1,2] sorted is [1,2,3], reversed slice [::-1] gives [3,2,1].[3, 2, 1", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "The user wants only the Python keyword used to define a function. That's \"def\".d", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "The user asks: \"What is the capital of Japan? One word.\" Answer: Tokyo.Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "The user wants me to reverse the string 'agent' and reply with the result only.\n", "pass": true}], "t": 628, "ts": 1798205630.9}
+{"config": "single", "test": "load", "ok": true, "n_cpu_moe": 24, "vram_mb": [11747, 1], "t": 26, "ts": 1798207935.6}
+{"config": "single", "test": "gen", "mtp": false, "tps": 51.3, "t": 48, "ts": 1798207957.6}
+{"config": "single", "test": "prefill", "tps": 718.3, "prompt_n": 7857, "t": 59, "ts": 1798207968.5}
+{"config": "single", "test": "gen_deep", "tps": 51.9, "context_tokens": 24065, "t": 95, "ts": 1798208005.2}
+{"config": "single", "test": "team", "mtp": false, "agents": 1, "each_tps": 53.4, "total_tps": 48.8, "t": 106, "ts": 1798208015.7}
+{"config": "single", "test": "team", "mtp": false, "agents": 2, "each_tps": 43.8, "total_tps": 82.7, "t": 118, "ts": 1798208028.1}
+{"config": "single", "test": "team", "mtp": false, "agents": 3, "each_tps": 32.9, "total_tps": 93.3, "t": 135, "ts": 1798208044.5}
+{"config": "single", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "```\n[3, 2, 1]\n```", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "`def`", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 137, "ts": 1798208047.0}
+{"config": "single", "test": "team", "mtp": true, "agents": 1, "each_tps": 71.9, "total_tps": 65.8, "t": 179, "ts": 1798208088.8}
+{"config": "single", "test": "team", "mtp": true, "agents": 3, "each_tps": 35.2, "total_tps": 98.1, "t": 195, "ts": 1798208104.5}
+{"config": "single", "test": "sanity", "mtp": true, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "```\n[3, 2, 1]\n```", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "`def`", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "identical_to_no_mtp": true, "t": 197, "ts": 1798208107.2}
+{"config": "single", "test": "gen", "mtp": true, "tps": 70.7, "n_cpu_moe": 32, "base_tps_same_placement": 45.9, "t": 239, "ts": 1798208149.0}
+{"config": "single", "test": "context", "kv": "f16", "max_ctx": 98304, "vram_mb": [11637, 1], "t": 253, "ts": 1798208162.7}
+{"config": "single", "test": "context", "kv": "q8_0", "max_ctx": 98304, "vram_mb": [10543, 1], "t": 273, "ts": 1798208182.3}
+{"config": "two_engines", "test": "load", "ok": true, "n_cpu_moe": 24, "vram_mb": [10877, 10877], "threads_each": 11, "t": 287, "ts": 1798208196.6}
+{"config": "two_engines", "test": "gen", "mtp": false, "tps": 52.4, "t": 308, "ts": 1798208218.2}
+{"config": "two_engines", "test": "team", "mtp": false, "agents": 1, "each_tps": 52.0, "total_tps": 49.3, "t": 319, "ts": 1798208228.5}
+{"config": "two_engines", "test": "team", "mtp": false, "agents": 2, "each_tps": 48.0, "total_tps": 86.8, "t": 331, "ts": 1798208240.3}
+{"config": "two_engines", "test": "team", "mtp": false, "agents": 3, "each_tps": 38.6, "total_tps": 96.9, "t": 346, "ts": 1798208256.2}
+{"config": "two_engines", "test": "team", "mtp": false, "agents": 4, "each_tps": 32.7, "total_tps": 122.5, "t": 363, "ts": 1798208272.9}
+{"config": "two_engines", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "```\n[3, 2, 1]\n```", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "`def`", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 366, "ts": 1798208275.4}
+{"config": "basalt_single", "test": "load", "ok": false, "reason": "Basalt needs a Blackwell GPU (RTX 50 series); this card is not supported", "t": 378, "ts": 1798208288.3}
+{"config": "basalt_dual", "test": "load", "ok": false, "reason": "Basalt needs a Blackwell GPU (RTX 50 series); this card is not supported", "t": 379, "ts": 1798208288.3}
+{"config": "strata_single", "test": "load", "ok": true, "vram_mb": [11179, 10951], "t": 494, "ts": 1798208404.0}
+{"config": "strata_single", "test": "gen", "mtp": false, "tps": 88.2, "t": 507, "ts": 1798208416.3}
+{"config": "strata_single", "test": "team", "mtp": false, "agents": 1, "each_tps": 87.8, "total_tps": 87.4, "t": 512, "ts": 1798208422.1}
+{"config": "strata_single", "test": "team", "mtp": false, "agents": 2, "each_tps": 68.3, "total_tps": 134.7, "t": 520, "ts": 1798208429.7}
+{"config": "strata_single", "test": "team", "mtp": false, "agents": 3, "each_tps": 58.6, "total_tps": 171.0, "t": 529, "ts": 1798208438.7}
+{"config": "strata_single", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "[3, 2, 1]", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "def", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 532, "ts": 1798208441.4}
+{"config": "strata_dual", "test": "load", "ok": true, "vram_mb": [1, 11197], "t": 573, "ts": 1798208482.5}
+{"config": "strata_dual", "test": "gen", "mtp": false, "tps": 82.2, "t": 586, "ts": 1798208495.6}
+{"config": "strata_dual", "test": "team", "mtp": false, "agents": 1, "each_tps": 81.7, "total_tps": 81.1, "t": 592, "ts": 1798208501.9}
+{"config": "strata_dual", "test": "team", "mtp": false, "agents": 2, "each_tps": 64.4, "total_tps": 127.4, "t": 600, "ts": 1798208509.9}
+{"config": "strata_dual", "test": "team", "mtp": false, "agents": 3, "each_tps": 54.3, "total_tps": 159.7, "t": 610, "ts": 1798208519.6}
+{"config": "strata_dual", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "[3, 2, 1]", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "def", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 613, "ts": 1798208522.4}
+{"config": "ik_single", "test": "load", "ok": true, "n_cpu_moe": 32, "vram_mb": [8613, 1], "t": 62, "ts": 1798208584.4}
+{"config": "ik_single", "test": "gen", "mtp": false, "tps": 51.8, "t": 83, "ts": 1798208605.1}
+{"config": "ik_single", "test": "prefill", "tps": 519.6, "prompt_n": 7842, "t": 98, "ts": 1798208620.2}
+{"config": "ik_single", "test": "gen_deep", "tps": 37.8, "context_tokens": 24050, "t": 148, "ts": 1798208670.8}
+{"config": "ik_single", "test": "team", "mtp": false, "agents": 1, "each_tps": 38.2, "total_tps": 37.1, "t": 162, "ts": 1798208684.6}
+{"config": "ik_single", "test": "team", "mtp": false, "agents": 2, "each_tps": 33.8, "total_tps": 60.5, "t": 179, "ts": 1798208701.5}
+{"config": "ik_single", "test": "team", "mtp": false, "agents": 3, "each_tps": 26.6, "total_tps": 74.8, "t": 199, "ts": 1798208722.0}
+{"config": "ik_single", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "17 \u00d7 23 = 391.391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "The user asks: print(sorted([3, 1, 2])[::-1]) \u2014 sorted gives [1,2,3], reversed s", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "The user wants only the Python keyword used to define a function. That's \"def\".d", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "The user asks: \"What is the capital of Japan? One word.\" Answer: Tokyo.Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "The user wants me to reverse the string 'agent' and reply with the result only.\n", "pass": true}], "t": 204, "ts": 1798208726.6}
+{"config": "ik_single", "test": "gen", "mtp": true, "error": "server exited", "t": 225, "ts": 1798208747.9}
+{"config": "ik_single", "test": "context", "kv": "f16", "max_ctx": 196608, "vram_mb": [10609, 1], "t": 234, "ts": 1798208756.1}
+{"config": "ik_single", "test": "context", "kv": "q8_0", "max_ctx": 196608, "vram_mb": [8809, 1], "t": 251, "ts": 1798208773.5}
+{"config": "ik_layer", "test": "load", "ok": true, "n_cpu_moe": 0, "vram_mb": [11529, 11065], "t": 267, "ts": 1798208789.7}
+{"config": "ik_layer", "test": "gen", "mtp": false, "tps": 77.2, "t": 281, "ts": 1798208803.6}
+{"config": "ik_layer", "test": "prefill", "tps": 1581.4, "prompt_n": 7842, "t": 286, "ts": 1798208808.6}
+{"config": "ik_layer", "test": "gen_deep", "tps": 47.7, "context_tokens": 24050, "t": 308, "ts": 1798208830.9}
+{"config": "ik_layer", "test": "team", "mtp": false, "agents": 1, "each_tps": 47.9, "total_tps": 46.6, "t": 319, "ts": 1798208841.9}
+{"config": "ik_layer", "test": "team", "mtp": false, "agents": 2, "each_tps": 43.4, "total_tps": 76.7, "t": 333, "ts": 1798208855.2}
+{"config": "ik_layer", "test": "team", "mtp": false, "agents": 3, "each_tps": 32.5, "total_tps": 91.5, "t": 350, "ts": 1798208872.0}
+{"config": "ik_layer", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "17 \u00d7 23 = 391.391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "The list [3,1,2] sorted is [1,2,3], reversed slice [::-1] gives [3,2,1].[3, 2, 1", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "The user wants only the Python keyword used to define a function. That's \"def\".d", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "The user asks: \"What is the capital of Japan? One word.\" Answer: Tokyo.Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "The user wants me to reverse the string 'agent' and reply with the result only.\n", "pass": true}], "t": 353, "ts": 1798208875.3}
+{"config": "ik_layer", "test": "gen", "mtp": true, "error": "server exited", "t": 383, "ts": 1798208905.5}
+{"config": "ik_layer", "test": "context", "kv": "f16", "max_ctx": 98304, "vram_mb": [11319, 10957], "t": 406, "ts": 1798208928.3}
+{"config": "ik_layer", "test": "context", "kv": "q8_0", "max_ctx": 196608, "vram_mb": [11721, 11167], "t": 421, "ts": 1798208943.1}
+{"config": "ik_two_engines", "test": "load", "ok": true, "n_cpu_moe": 32, "vram_mb": [7715, 7715], "threads_each": 11, "t": 465, "ts": 1798208987.2}
+{"config": "ik_two_engines", "test": "gen", "mtp": false, "tps": 52.2, "t": 485, "ts": 1798209008.0}
+{"config": "ik_two_engines", "test": "team", "mtp": false, "agents": 1, "each_tps": 52.2, "total_tps": 49.6, "t": 496, "ts": 1798209018.3}
+{"config": "ik_two_engines", "test": "team", "mtp": false, "agents": 2, "each_tps": 50.2, "total_tps": 94.7, "t": 507, "ts": 1798209029.1}
+{"config": "ik_two_engines", "test": "team", "mtp": false, "agents": 3, "each_tps": 36.9, "total_tps": 87.2, "t": 524, "ts": 1798209046.8}
+{"config": "ik_two_engines", "test": "team", "mtp": false, "agents": 4, "each_tps": 30.6, "total_tps": 114.6, "t": 542, "ts": 1798209064.6}
+{"config": "ik_two_engines", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "17 \u00d7 23 = 391.391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "The user asks: print(sorted([3, 1, 2])[::-1]) \u2014 sorted gives [1,2,3], reversed s", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "The user wants only the Python keyword used to define a function. That's \"def\".d", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "The user asks: \"What is the capital of Japan? One word.\" Answer: Tokyo.Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "The user wants me to reverse the string 'agent' and reply with the result only.\n", "pass": true}], "t": 547, "ts": 1798209069.4}
+{"config": "avalon_single", "test": "load", "ok": true, "n_cpu_moe": 32, "vram_mb": [11699, 1], "t": 127, "ts": 1798209215.5}
+{"config": "avalon_single", "test": "gen", "mtp": false, "tps": 60.6, "t": 145, "ts": 1798209233.6}
+{"config": "avalon_single", "test": "prefill", "tps": 1083.4, "prompt_n": 7857, "t": 152, "ts": 1798209240.9}
+{"config": "avalon_single", "test": "gen_deep", "tps": 56.4, "context_tokens": 24065, "t": 177, "ts": 1798209265.8}
+{"config": "avalon_single", "test": "team", "mtp": false, "agents": 1, "each_tps": 60.5, "total_tps": 54.7, "t": 186, "ts": 1798209275.2}
+{"config": "avalon_single", "test": "team", "mtp": false, "agents": 2, "each_tps": 50.7, "total_tps": 96.8, "t": 197, "ts": 1798209285.7}
+{"config": "avalon_single", "test": "team", "mtp": false, "agents": 3, "each_tps": 43.0, "total_tps": 120.4, "t": 210, "ts": 1798209298.5}
+{"config": "avalon_single", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "```\n[3, 2, 1]\n```", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "`def`", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 212, "ts": 1798209300.6}
+{"config": "avalon_single", "test": "team", "mtp": true, "agents": 1, "each_tps": 95.5, "total_tps": 91.1, "t": 275, "ts": 1798209364.0}
+{"config": "avalon_single", "test": "team", "mtp": true, "agents": 3, "error": "Remote end closed connection without response", "t": 293, "ts": 1798209381.9}
+{"config": "avalon_layer", "test": "load", "ok": true, "n_cpu_moe": 0, "vram_mb": [11765, 11207], "t": 101, "ts": 1798210769.4}
+{"config": "avalon_layer", "test": "gen", "mtp": false, "tps": 64.5, "t": 118, "ts": 1798210786.2}
+{"config": "avalon_layer", "test": "prefill", "tps": 2917.3, "prompt_n": 7857, "t": 120, "ts": 1798210789.0}
+{"config": "avalon_layer", "test": "gen_deep", "tps": 59.1, "context_tokens": 24065, "t": 133, "ts": 1798210801.6}
+{"config": "avalon_layer", "test": "team", "mtp": false, "agents": 1, "each_tps": 64.5, "total_tps": 58.2, "t": 142, "ts": 1798210810.4}
+{"config": "avalon_layer", "test": "team", "mtp": false, "agents": 2, "each_tps": 54.8, "total_tps": 106.1, "t": 151, "ts": 1798210820.0}
+{"config": "avalon_layer", "test": "team", "mtp": false, "agents": 3, "each_tps": 47.3, "total_tps": 134.1, "t": 163, "ts": 1798210831.5}
+{"config": "avalon_layer", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "```\n[3, 2, 1]\n```", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "def", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tegna", "pass": false}], "t": 164, "ts": 1798210833.1}
+{"config": "avalon_layer", "test": "gen", "mtp": true, "error": "did not fit (out of memory)", "t": 539, "ts": 1798211207.3}
+{"config": "avalon_layer", "test": "context", "kv": "f16", "max_ctx": 98304, "vram_mb": [11537, 10989], "t": 776, "ts": 1798211445.0}
+{"config": "avalon_layer", "test": "context", "kv": "q8_0", "max_ctx": 196608, "vram_mb": [11619, 11071], "t": 904, "ts": 1798211572.9}
+{"config": "basalt_single", "test": "load", "ok": false, "reason": "Basalt needs a Blackwell GPU (RTX 50 series); this card is not supported", "t": 6, "ts": 1798211586.1}
+{"config": "basalt_dual", "test": "load", "ok": false, "reason": "Basalt needs a Blackwell GPU (RTX 50 series); this card is not supported", "t": 6, "ts": 1798211586.1}
+{"config": "strata_single", "test": "load", "ok": true, "vram_mb": [11197, 1], "t": 46, "ts": 1798211626.6}
+{"config": "strata_single", "test": "gen", "mtp": false, "tps": 82.2, "t": 59, "ts": 1798211639.7}
+{"config": "strata_single", "test": "team", "mtp": false, "agents": 1, "each_tps": 81.6, "total_tps": 81.2, "t": 66, "ts": 1798211646.0}
+{"config": "strata_single", "test": "team", "mtp": false, "agents": 2, "each_tps": 64.0, "total_tps": 126.9, "t": 74, "ts": 1798211654.1}
+{"config": "strata_single", "test": "team", "mtp": false, "agents": 3, "each_tps": 54.6, "total_tps": 160.0, "t": 83, "ts": 1798211663.7}
+{"config": "strata_single", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "[3, 2, 1]", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "def", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 87, "ts": 1798211667.1}
+{"config": "strata_dual", "test": "load", "ok": true, "vram_mb": [11179, 10951], "t": 133, "ts": 1798211713.0}
+{"config": "strata_dual", "test": "gen", "mtp": false, "tps": 88.1, "t": 145, "ts": 1798211725.3}
+{"config": "strata_dual", "test": "team", "mtp": false, "agents": 1, "each_tps": 87.7, "total_tps": 87.3, "t": 151, "ts": 1798211731.2}
+{"config": "strata_dual", "test": "team", "mtp": false, "agents": 2, "each_tps": 68.7, "total_tps": 135.6, "t": 158, "ts": 1798211738.7}
+{"config": "strata_dual", "test": "team", "mtp": false, "agents": 3, "each_tps": 58.7, "total_tps": 171.0, "t": 167, "ts": 1798211747.7}
+{"config": "strata_dual", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "[3, 2, 1]", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "def", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 170, "ts": 1798211750.4}
+{"config": "strata_compact", "test": "load", "ok": true, "vram_mb": [10707, 1], "t": 0, "ts": 1798212087.1}
+{"config": "strata_compact", "test": "gen", "mtp": false, "tps": 74.7, "t": 15, "ts": 1798212101.7}
+{"config": "strata_compact", "test": "prefill", "tps": 1741.4, "prompt_n": 7856, "t": 19, "ts": 1798212106.3}
+{"config": "strata_compact", "test": "team", "mtp": false, "agents": 1, "each_tps": 79.2, "total_tps": 77.3, "t": 26, "ts": 1798212112.9}
+{"config": "strata_compact", "test": "team", "mtp": false, "agents": 2, "each_tps": 43.9, "total_tps": 86.7, "t": 38, "ts": 1798212124.7}
+{"config": "strata_compact", "test": "team", "mtp": false, "agents": 3, "each_tps": 36.7, "total_tps": 108.6, "t": 52, "ts": 1798212138.9}
+{"config": "strata_compact", "test": "gen_deep", "tps": 64.2, "context_tokens": 24064, "t": 70, "ts": 1798212157.1}
+{"config": "strata_compact", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "```\n[3, 2, 1]\n```", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "def", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 75, "ts": 1798212161.7}
+{"config": "strata_mtp_single", "test": "load", "ok": true, "vram_mb": [11211, 1], "t": 0, "ts": 1798213107.4}
+{"config": "strata_mtp_single", "test": "gen", "mtp": false, "tps": 124.2, "t": 9, "ts": 1798213116.3}
+{"config": "strata_mtp_single", "test": "prefill", "tps": 2200.9, "prompt_n": 7856, "t": 13, "ts": 1798213119.9}
+{"config": "strata_mtp_single", "test": "team", "mtp": false, "agents": 1, "each_tps": 110.5, "total_tps": 105.6, "t": 18, "ts": 1798213124.8}
+{"config": "strata_mtp_single", "test": "team", "mtp": false, "agents": 2, "each_tps": 64.3, "total_tps": 127.1, "t": 26, "ts": 1798213132.8}
+{"config": "strata_mtp_single", "test": "team", "mtp": false, "agents": 3, "each_tps": 57.4, "total_tps": 170.2, "t": 35, "ts": 1798213141.9}
+{"config": "strata_mtp_single", "test": "gen_deep", "tps": 101.8, "context_tokens": 24064, "t": 48, "ts": 1798213155.5}
+{"config": "strata_mtp_single", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "[3, 2, 1]", "pass": true}, {"q": "Reply with only the Python keyword used ", "answer": "def", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 51, "ts": 1798213158.2}
+{"config": "strata_mtp_dual", "test": "load", "ok": true, "vram_mb": [11189, 11143], "t": 0, "ts": 1798213217.3}
+{"config": "strata_mtp_dual", "test": "gen", "mtp": false, "tps": 124.3, "t": 9, "ts": 1798213226.4}
+{"config": "strata_mtp_dual", "test": "prefill", "tps": 2610.0, "prompt_n": 7856, "t": 12, "ts": 1798213229.4}
+{"config": "strata_mtp_dual", "test": "team", "mtp": false, "agents": 1, "each_tps": 121.5, "total_tps": 115.6, "t": 17, "ts": 1798213233.8}
+{"config": "strata_mtp_dual", "test": "team", "mtp": false, "agents": 2, "each_tps": 66.1, "total_tps": 130.5, "t": 24, "ts": 1798213241.7}
+{"config": "strata_mtp_dual", "test": "team", "mtp": false, "agents": 3, "each_tps": 60.3, "total_tps": 179.0, "t": 33, "ts": 1798213250.3}
+{"config": "strata_mtp_dual", "test": "gen_deep", "tps": 109.6, "context_tokens": 24064, "t": 43, "ts": 1798213259.8}
+{"config": "strata_mtp_dual", "test": "sanity", "mtp": false, "answers": [{"q": "What is 17 times 23? Reply with the numb", "answer": "391", "pass": true}, {"q": "What does this print? print(sorted([3, 1", "answer": "", "pass": false}, {"q": "Reply with only the Python keyword used ", "answer": "def", "pass": true}, {"q": "What is the capital of Japan? One word.", "answer": "Tokyo", "pass": true}, {"q": "Reverse the string 'agent' and reply wit", "answer": "tnega", "pass": true}], "t": 45, "ts": 1798213262.5}

@@ -1,0 +1,21 @@
+engine,cards,setup,mtp,one_agent_tok_s,long_context_24k_tok_s,prompt_read_tok_s,three_agent_total_tok_s,max_context,answers_5,notes
+llama.cpp,1,single (--n-cpu-moe 24),off,51.3,51.9,718,93.3,96K,5/5,first run 37.5 discarded (CPU busy)
+llama.cpp,1,single (--n-cpu-moe 32),on,70.7,,,98.1,,5/5,same placement without MTP = 45.9
+llama.cpp,2,layer split -sm layer -ts 1,1,off,75.1,68.2,2413,143.6,192K (q8 KV),4/5,4/5 = model slip
+llama.cpp,2,layer split + MTP,on,110.0,,,207.7,,5/5,draft acceptance 0.854
+llama.cpp,2,tensor split -sm tensor,off,81.4,,1706,161.3,,5/5,
+llama.cpp,2,row split -sm row,off,FAILED,,,,,,device CUDA0 does not support split buffers
+llama.cpp,2,two engines (one per card) -t 11 -tb 11,off,52 (per engine),,,4 agents 122.5,,,threads must be split
+ik_llama.cpp,1,single (32 CPU layers),off,51.8,37.8,520,,192K,5/5,slows after long prompt
+ik_llama.cpp,2,layer,off,77.2,47.7,,91.5,192K (q8 KV),5/5,
+ik_llama.cpp,2,graph,off,77.0,,,,,5/5,log shows 77.82
+ik_llama.cpp,2,two engines,off,,,,4 agents 114.6,,,
+Avalon,1,single,off,60.6,56.4,1083,,,5/5,
+Avalon,1,single,on,95.5,,,crashed with 3 agents,,,not steady for teams
+Avalon,2,layer,off,64.5,59.1,2917,134.1,192K (q8 KV),4/5,MTP OOM on two cards
+Strata,1,default,off,82.2,,,160.0,,5/5,
+Strata,1,default,on,124.2,101.8,2201,~170,,5/5,RAM ~38 GB; one request at a time per Strata log
+Strata,2,default,off,88.1,,,171.0,,5/5,
+Strata,2,default,on,124.3,109.6,2610,~179,,4/5,RAM ~39 GB
+Strata Compact build,1,own build,off,74.7,64.2,1741,108.6,,5/5,
+Basalt,-,-,-,unsupported,,,,,,Blackwell only (cc 12.x)

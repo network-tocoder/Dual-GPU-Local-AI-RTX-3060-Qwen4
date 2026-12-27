@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Template: rename to engines/basalt.sh (or strata.sh) and fill in the TODO lines.
+ACTION=$1; GPUS=$2; PORT=$3
+PIDFILE=/tmp/engine_$(basename "$0" .sh).pid
+case "$ACTION" in
+  start)
+    export CUDA_VISIBLE_DEVICES=$GPUS
+    # TODO: your engine's launch command, serving on $PORT, for example:
+    # nohup basalt serve --model /workspace/models/... --port "$PORT" --max-running 3 > /workspace/dualgpu/logs/basalt.log 2>&1 &
+    echo $! > "$PIDFILE"
+    for i in $(seq 1 180); do                      # wait up to 15 minutes
+      curl -sf "http://127.0.0.1:$PORT/v1/models" >/dev/null && exit 0
+      kill -0 "$(cat "$PIDFILE")" 2>/dev/null || { echo "engine exited during load"; exit 1; }
+      sleep 5
+    done
+    echo "timed out"; exit 1 ;;
+  stop)
+    kill "$(cat "$PIDFILE")" 2>/dev/null; sleep 5 ;;
+esac
