@@ -1,5 +1,14 @@
 # Is a Second RTX 3060 Worth It for Local AI? (4 Engines Tested)
 
+![GPUs](https://img.shields.io/badge/GPUs-2x%20RTX%203060%2012GB-76b900)
+![Model](https://img.shields.io/badge/Model-Qwen4%2035B--A3B-1f6feb)
+![Engines](https://img.shields.io/badge/Engines-llama.cpp%20%7C%20ik__llama.cpp%20%7C%20Avalon%20%7C%20Strata-orange)
+![Cloud API](https://img.shields.io/badge/Cloud%20API-%240-brightgreen)
+
+📺 **Video:** [Watch on YouTube](https://www.youtube.com/watch?v=pwIgNh7-p78)
+
+[![Watch the video](https://img.youtube.com/vi/pwIgNh7-p78/hqdefault.jpg)](https://www.youtube.com/watch?v=pwIgNh7-p78)
+
 Test kit, commands and full results from the NetworkCoder video on running **Qwen4 35B-A3B** on one and two **RTX 3060 12GB** cards.
 
 Model: [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF), `UD-IQ4_XS` (~32 GB, two files).
