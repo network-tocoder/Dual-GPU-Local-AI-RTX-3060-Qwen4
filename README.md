@@ -7,7 +7,7 @@
 
 📺 **Video:** [Watch on YouTube](https://www.youtube.com/watch?v=pwIgNh7-p78)
 
-[![Watch the video](https://img.youtube.com/vi/pwIgNh7-p78/hqdefault.jpg)](https://www.youtube.com/watch?v=pwIgNh7-p78)
+[![Watch the video](https://img.youtube.com/vi/pwIgNh7-p78/maxresdefault.jpg)](https://www.youtube.com/watch?v=pwIgNh7-p78)
 
 Test kit, commands and full results from the NetworkCoder video on running **Qwen4 35B-A3B** on one and two **RTX 3060 12GB** cards.
 
